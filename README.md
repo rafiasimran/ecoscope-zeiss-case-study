@@ -4,9 +4,9 @@
 
 Microscope workstations in research labs use a lot of energy, and a surprising share of it is wasted: live view left running when nobody is watching, scans repeated when an earlier result could be reused, machines sitting idle at full power after an experiment ends. ZEISS asked hackathon teams to find that waste in real workflow data and suggest fixes, without making the science slower or worse.
 
-Our team of four built **EcoScope** in two days, and it won first place.
+Our team of four built **EcoScope** in two days and we won first place.
 
-**[→ Try the live demo](https://ecoscope-five.vercel.app/)** · **[Prototype & pitch notes](https://rural-rudbeckia-0ce.notion.site/EcoScope-ZEISS-3652159900248002b042e08e747fedef)** · **[Source code (Tooba's repo)](https://github.com/toobahasnain/ecoscope)**
+**[Live demo](https://ecoscope-five.vercel.app/)** · **[Prototype & pitch notes](https://rural-rudbeckia-0ce.notion.site/EcoScope-ZEISS-3652159900248002b042e08e747fedef)** · **[Source code (Tooba's repo)](https://github.com/toobahasnain/ecoscope)**
 
 ---
 
@@ -48,11 +48,11 @@ EcoScope was a team effort. The application code was written by **[Syeda Tooba H
 
 Next.js · TypeScript · Google Gemini API · PapaParse · Recharts · Vercel · Figma (prototype)
 
-## What I took away from it
+## What I learned
 
-- In a short build, **explainability beats cleverness**. Judges, like future users, trusted results they could follow.
-- **Privacy can be designed in from the start.** Sending only aggregated metrics to the LLM made the tool realistic for actual lab use.
-- A clear story matters as much as the code. The demo and the pitch were planned around one question: *how much energy does this save, and what should the scientist do next?*
+- With only two days, a simple model we could explain worked better than something more complex. The judges trusted results they could follow.
+- Sending only summary numbers to the LLM, not raw lab data, made the tool more realistic for real labs.
+- The pitch mattered as much as the code. We built the demo around one question: how much energy does this save, and what should the scientist do next?
 
 ---
 
